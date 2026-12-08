@@ -3,7 +3,7 @@ entries:
   common:
   - apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-08T06:06:41.528685Z"
+    created: "2026-12-08T06:08:04.639177844Z"
     description: Shared Helm template helpers for Ethalium charts
     digest: 177ba67d8b74f91b6b959d1baa7a2bc8f53210f2be452af3560278ff75a627f0
     keywords:
@@ -39,4 +39,4 @@ entries:
     urls:
     - http://charts.ethalium.eu/packages/common/common-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-08T06:06:41.528138475Z"
+generated: "2026-12-08T06:08:04.638815878Z"
