@@ -13,5 +13,5 @@ helm install <releaseName> ethalium/<chart> --version <version>
 <!-- CHARTS:START -->
 | Chart | Version&nbsp;(Stable) | Description |
 |:------|:-----------------|:------------|
-| [`common`](https://github.com/ethalium-charts/common) | `1.0.0` | Shared functions/templates for helm charts |  |
+| [`common`](https://github.com/ethalium-charts/common) | `1.0.0` | Shared Helm template helpers for Ethalium charts |  |
 <!-- CHARTS:END -->
