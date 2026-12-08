@@ -2,8 +2,27 @@ apiVersion: v1
 entries:
   common:
   - apiVersion: v2
+    appVersion: 1.1.0
+    created: "2026-12-08T06:06:41.528685Z"
+    description: Shared Helm template helpers for Ethalium charts
+    digest: 177ba67d8b74f91b6b959d1baa7a2bc8f53210f2be452af3560278ff75a627f0
+    keywords:
+    - common
+    - helper
+    - ethalium
+    maintainers:
+    - name: marxlnfcs
+      url: https://github.com/marxlnfcs
+    name: common
+    sources:
+    - https://github.com/ethalium-charts/common
+    type: library
+    urls:
+    - http://charts.ethalium.eu/packages/common/common-1.1.0.tgz
+    version: 1.1.0
+  - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-08T05:55:13.168736879Z"
+    created: "2026-12-08T06:06:41.52848019Z"
     description: Shared Helm template helpers for Ethalium charts
     digest: 0673057cd820618bae9f65aa0634815d6188c28a98b83246e11820ad947132c6
     keywords:
@@ -20,4 +39,4 @@ entries:
     urls:
     - http://charts.ethalium.eu/packages/common/common-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-08T05:55:13.168236267Z"
+generated: "2026-12-08T06:06:41.528138475Z"
